@@ -8,7 +8,7 @@ app = Flask(__name__)
 
 BOT_TOKEN = "8545468286:AAEC32o2zzNa6EsHoxCo8L-L9uAQalSlmec"
 
-APP_URL = "https://your-app.onrender.com"
+APP_URL = "railway-production-6154b57d.up.railway.app"
 
 PORT = 10000
 
