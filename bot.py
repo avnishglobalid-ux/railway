@@ -4,7 +4,7 @@ from collections import deque
 
 app = Flask(__name__)
 
-BOT_TOKEN = "8824545544:AAFSglrIZ4k_80aF8tvCucGo9GSlKfwydiw"
+BOT_TOKEN = "8545468286:AAEC32o2zzNa6EsHoxCo8L-L9uAQalSlmec"
 TG = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 # ================== CONFIG ==================
